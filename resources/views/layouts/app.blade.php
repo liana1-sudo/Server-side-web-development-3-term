@@ -24,7 +24,7 @@
     </main>
 
     <footer class="bg-gray-800 text-gray-300 text-center py-4 border-t border-gray-700">
-        <p class="text-sm">Выполнила: Кузнецова Лиана<span class="font-semibold text-white">Кузнецова Лиана Эдуардовна</span> | Группа: <span class="font-semibold text-white">251-321</span> | Московский Политех</p>
+        <p class="text-sm">Выполнила:<span class="font-semibold text-white">Кузнецова Лиана Эдуардовна</span> | Группа: <span class="font-semibold text-white">251-321</span> | Московский Политех</p>
     </footer>
 
 </body>
